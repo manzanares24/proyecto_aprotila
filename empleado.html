@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="empleado.css" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo_details">
+            <Img class="fa-solid fa-user-plus" src="images/aprotilaa.png" style="width: 63px; height: 50px;"></Img>
+            <div class="logo_name">Empleado</div>
+            <i class="bx bx-menu" id="btn"></i>
+        </div>
+        <ul class="nav-list">
+
+            <li>
+                <a href="tablasRegistroPeces.html">
+                    <i class="fa-sharp fa-solid fa-fish"></i>
+                    <span class="link_name">Registro Peces</span>
+                </a>
+                <span class="tooltip">Registro Peces</span>
+            </li>
+
+            <li>
+                <a href="tablaproveedores.html">
+                    <i class="fa-solid fa-parachute-box"></i>
+                    <span class="link_name">Proveedores</span>
+                </a>
+                <span class="tooltip">Proveedores</span>
+            </li>
+
+            <li class="profile">
+                <div class="profile_details">
+                    <img src="mujer.png" alt="Imagen perfil">
+                    <div class="profile_content">
+                        <div class="name"><input id="Encarga" class="nomb" type="text" placeholder="Encargado" readonly></div>
+                        <div class="designation">Empleados</div>
+                    </div>
+                </div>
+                <i class="bx bx-log-out" id="log_out" onclick="salir()"></i>
+            </li>
+        </ul>
+    </div>
+
+
+
+    <div class="divSECTION">
+        <section class="home-section">
+            <form class="textPRIN">
+                <label>Bienvenido</label>
+                <input id="Encargado" class="nomb" type="text" placeholder="Encargado" readonly>
+            </form>
+            <br>
+            <div class="main-skills">
+
+                <div class="card uno">
+                    <i class="fa-sharp fa-solid fa-fish"></i>
+                    <h3>Registro de Peces</h3>
+                    <button id="BotonV1">Registrar</button>
+                </div>
+
+                <div class="card dos">
+                    <i class="fa-solid fa-wheat-awn-circle-exclamation"></i>
+                    <h3>Consumos por pila</h3>
+                    <button id="BotonV2">Consumo</button>
+                </div>
+
+                <div class="card dos">
+                    <i class="fa-solid fa-wheat-awn-circle-exclamation"></i>
+                    <h3>Consumos</h3>
+                    <button id="BotonV3">Consumo</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="home-section">
+            <div class="main-skills">
+
+                <div class="card cuatro">
+                    <i class="fa-solid fa-cart-arrow-down"></i>
+                    <h3>Ventas</h3>
+                    <button id="BotonV4">Realizar Venta</button>
+                </div>
+
+                <div class="card cinco">
+                    <i class="fa-solid fa-person-military-pointing"></i>
+                    <h3>Proveedores</h3>
+                    <button id="BotonV5">Registrar</button>
+                </div>
+
+                <div class="card seis">
+                    <i class="fa-sharp fa-solid fa-clipboard"></i>
+                    <h3>Mortalidad</h3>
+                    <button id="BotonV6">Registrar</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="home-section">
+            <div class="main-skills">
+
+                <div class="card siete">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <h3>Compras</h3>
+                    <button id="BotonV7">Realizar Venta</button>
+                </div>
+
+                <div class="card nueve">
+                    <i class="fa-sharp fa-solid fa-clipboard"></i>
+                    <h3>Inventario</h3>
+                    <button id="BotonV8">Registrar</button>
+                </div>
+
+                <div class="card ocho">
+                    <i class="fa-solid fa-person-military-pointing"></i>
+                    <h3>Mantenimiento Pilas</h3>
+                    <button id="BotonV9">Registrar</button>
+                </div>
+
+            </div>
+
+        </section>
+        <section class="home-section">
+            <div class="main-skills">
+                <div class="card tres">
+
+                    <i class="fa-solid fa-truck"></i>
+                    <h3>Trazabilidad</h3>
+                    <button id="BotonV10">Registrar</button>
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="barra.js"></script>
+    <script src="btn.js"></script>
+
+</body>
+
+</html>

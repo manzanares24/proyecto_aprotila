@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="alimentacion.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <div class="container">
+    <a href="barra.html">
+      <img src="images/export.png" alt="Volver a la tabla" id="export">
+    </a>
+    <div class="title">Consumos</div>
+    <div class="content">
+      <form action="#">
+        <div class="user-details">
+          <div class="input-box" id="Elim">
+            <span class="details">Registro por Pila</span>
+            <select class="form-select" aria-label="Default select example" id="alimento">
+              <option value="null">Elija el registro a actualizar...</option>
+            </select>
+          </div>
+
+          <div class="input-box" id="consumosSp">
+            <span class="details">Registro Sin Pila</span>
+            <select class="form-select" aria-label="Default select example" id="sinPila">
+              <option value="null">Elija el registro a actualizar...</option>
+            </select>
+          </div>
+
+          <div class="input-box">
+            <span class="details">Fecha</span>
+            <input id="Fecha" type="datetime" placeholder="Fecha" required>
+          </div>
+          <div class="input-box">
+            <span class="details">Tipo Consumo</span>
+            <select class="form-select" aria-label="Default select example" id="tipoConsumo">
+              <option value="null">Elija el consumo...</option>
+            </select>
+          </div>
+          <div class="input-box" id="pilas">
+            <span class="details">Pila </span>
+            <select class="form-select" aria-label="Default select example" id="NumPila">
+              <option value="null">Elija el número de pila...</option>
+            </select>
+          </div>
+          <div class="input-box">
+            <span class="details" id="cantidadC">Cantidad <span id="medida"></span></span>
+            <input id="Cantidad" type="number" placeholder="Cantidad concentrado" min="0" required>
+          </div>
+          <div class="input-box">
+            <span class="details">Encargado</span>
+            <input id="Encargado" type="text" placeholder="Encargado" readonly>
+          </div>
+          <div class="input-box">
+            <span class="details">Observaciones</span>
+            <input id="Observaciones" type="text" placeholder="Observaciones" required>
+          </div>
+        </div>
+
+        <button id="Guardar" class="button" onclick="agregar()">Guardar</button>
+        <button id="Guardar2" class="button" onclick="agregar2()">Guardar</button>
+        <button id="Actualizar" class="button" onclick="actualizar()">Actualizar</button>
+        <button id="Actualizar2" class="button" onclick="actualizar2()">Actualizar</button>
+      </form>
+    </div>
+  </div>
+  <script src="alimentacion.js"></script>
+</body>
+
+</html>

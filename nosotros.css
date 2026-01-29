@@ -1,0 +1,583 @@
+@import url('https://fonts.googleapis.com/css2?family=Gilda+Display&family=Poppins');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+.section{
+    width: 100%;
+    min-height: 92vh;
+}
+
+.section2{
+    width: 100%;
+    min-height: 73vh;
+    margin-bottom: 5px;
+}
+
+.section3{
+    margin-top: 0px;
+    width: 100%;
+    min-height: 70vh;
+}
+
+.container{
+    width: 90%;
+    display: block;
+    margin: auto;
+    padding-top: 150px;
+}
+
+.container2{
+    width: 90%;
+    display: block;
+    margin: auto;
+    padding-top: 20px;
+    padding-bottom: 0px;
+}
+
+.container3{
+    width: 90%;
+    display: block;
+    margin: auto;
+    padding-top: 0px;
+    padding-bottom: 30px;
+}
+
+.content-section{
+    float: left;
+    width: 55%;
+}
+
+.content2-section2{
+    float: right;
+    width: 55%;
+}
+
+.content3-section3{
+    float: left;
+    width: 40%;
+}
+
+.image-section{
+    float: right;
+    width: 40%;
+    position: relative;
+    animation: mover2 5s infinite;
+}
+
+.image2-section2{
+    float: left;
+    width: 40%;
+    position: relative;
+    animation: mover2 5s infinite;
+}
+
+.map-section33 {
+    float: right;
+    width: 50%;
+    position: absolute;
+    height:350px;
+    border:0;
+    margin-left: 45%;
+}
+
+#imMap{
+    width: 170px;
+    height: 170px; 
+    padding: 27px; 
+    margin-left: 23%;
+}
+
+.image-section img{
+    width: 100%;
+    height: 320px;
+    border: #226a97 6px solid;
+}
+
+.image2-section2 img{
+    width: 100%;
+    height: auto;
+    border: #226a97 6px solid;
+}
+
+
+@keyframes mover {
+    0% {
+      left: 0; /* Posición inicial de la imagen */
+    }
+    50% {
+      left: 50px; /* Posición intermedia de la imagen */
+      right: 20px;
+    }
+    100% {
+      left: 0; /* Posición final de la imagen */
+    }
+}
+
+@keyframes mover2 {
+    0% {
+      left: 0; /* Posición inicial de la imagen */
+    }
+    50% {
+      left: 20px; /* Posición intermedia de la imagen */
+      right: 50px;
+    }
+    100% {
+      left: 0; /* Posición final de la imagen */
+    }
+}
+
+.content-section .title, .content2-section2 .title2, .content3-section3 .title3{
+    text-transform: uppercase;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+}
+
+
+.content-section .content h3, .content2-section2 .content2 h3, .content3-section3 .content3 h3{
+    margin-top: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #2A8BC6;
+}
+
+.content-section .content p, .content2-section2 .content2 p, .content3-section3 .content3 p{
+    margin-top: 15px;
+    font-family: sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+@media (max-width: 980px){
+    .container{
+        width: 90%;
+        display: block;
+        margin: auto;
+        padding-top: 100px;
+        padding-bottom: 0px;
+        min-height: 90vh;
+    }
+    .content-section{
+        float: none;
+        width: 100%;
+        display: block;
+        margin: auto;
+    }
+    .image-section{
+        float: none;
+        width: 100%;
+        display: block;
+        margin: auto;
+        animation: none;
+    }
+    .image-section img{
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: auto;
+    }
+    .content-section .title{
+        text-align: center;
+        font-size: 19px;
+
+    }
+}
+
+@media (max-width: 980px){
+    .container2{
+        width: 90%;
+        display: block;
+        margin: auto;
+        padding-top: 80px;
+        padding-bottom: 100px;
+        min-height: 70vh;
+    }
+    .content2-section2{
+        float: none;
+        width: 100%;
+        display: block;
+        margin: auto;
+    }
+    .image2-section2{
+        float: none;
+        width: 100%;
+        display: block;
+        margin: auto;
+        animation: none;
+    }
+    .image2-section2 img{
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: auto;
+        margin-top: 28px;
+    }
+    .content2-section2 .title2{
+        text-align: center;
+        font-size: 17px;
+
+    }
+    .content2-section2 .social{
+        text-align: center;
+        margin-bottom: 25px;
+    }
+}
+ 
+.horario{
+    display: flex;
+    flex-direction: row;
+}
+
+@media (max-width: 980px){
+    .container3{
+        width: 100%;
+        display: block;
+        margin-bottom: 20px;
+        padding-top: 0px;
+        padding-bottom: 60px;
+        min-height: 60vh;
+        align-items: center;
+    }
+    .content3-section3{
+        float: none;
+        width: 100%;
+        display: block;
+        margin: auto;
+    }
+    .content3-section3 .title3{
+        text-align: center;
+        font-size: 19px;
+    }
+
+    .map-section33 {
+        float: center;
+        width: 85%;
+        height:350px;
+        border-bottom: 50px;
+        margin-right: 25px;
+        position: relative;
+    }
+
+    .map-section33 iframe{
+        float: none;
+        width: 100%;
+        height: 65%;
+        display: block;
+        animation: none;
+    }
+
+    #imMap{
+        width: 120px;
+        height: 120px; 
+        padding: 27px; 
+        margin-left: 35%;
+    }
+
+    .content3-section3 .content3 h3{
+        margin-top: 18px;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: #2A8BC6;
+    }
+    
+    .content3-section3 .content3 p{
+        padding: 20px;
+        margin-top: 0px;
+        font-family: sans-serif;
+        font-size: 18px;
+        line-height: 1.2;
+    }
+
+}
+
+
+/*-------------------------------Barra---------------------*/
+ñ{
+    background-color: #234175;
+    background-color: #2A8BC6;
+    background-color: #8AA83F;
+    background-color: #6A3022;
+    background-color: #D8D9DD;
+  }
+  
+  a.logo {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: 34px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  }
+  
+  
+  li a{
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  }
+  
+  a:hover {
+  opacity: 0.8;
+  color: #6A3022;
+  }
+  
+  
+  nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif;
+  background:#47c73b;
+  height: 12vh;
+  top: 0;
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+  }
+  
+  .nav-list {
+  list-style: none;
+  display: flex;
+  }
+  
+  .nav-list li {
+  font-size: 4vh;
+  letter-spacing: 3px;
+  margin-left: 32px;
+  display: flex;
+  justify-content:center ;
+  margin-top: 4px;
+  padding: 10px;
+  font-weight: 400;
+  }
+  
+  .mobile-menu {
+  display: none;
+  cursor: pointer;
+  }
+  
+  .mobile-menu div {
+  width: 32px;
+  height: 2px;
+  background: #fff;
+  margin: 5px;
+  transition: 0.3s;
+  }
+  
+  .nav-list.active {
+  transform: translateX(0);
+  height: auto;
+  background-color: #47c73b;
+  }
+  
+@keyframes navLinkFade {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/*--------------- responsive barra --------------- */
+@media (max-width: 980px) {
+    body {
+      overflow-x: hidden;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      margin-bottom: 0;
+      width: 100%;
+    }
+    
+    .nav-list {
+      z-index: 10;
+      position: fixed;
+      top: 9vh;
+      bottom: 0;
+      right: 0;
+      width: 50vw;
+      height: 100%;
+      background: #47c73b;
+      flex-direction: column;
+      align-items: center;
+      justify-content: safe;
+      transform: translateX(100%);
+      transition: transform 0.3s ease-in;
+      margin-bottom: 0;
+    }
+    
+    .nav-list li {
+      margin-left: 0;
+      opacity: 0;
+      font-size: 3vh;
+      margin-top: 30%;
+      margin-left: 5px;
+      font-weight: 400;
+    }
+    
+    .mobile-menu {
+      display: block;
+    }
+}
+
+/*---------------------footer------------------------*/
+footer{
+    bottom: 0;
+    background: #47c73b;
+    opacity: 90%;
+    height: auto;
+    width: 100%;
+    padding-top: 20px;
+    padding-left: 100px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+  
+  .footer-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  #logoF{
+    width: 250px;
+    height: 130px;
+  }
+  
+  .footer-content h3{
+    font-size: 2.1rem;
+    font-weight: 500;
+    text-transform: capitalize;
+    line-height: 3rem;
+    text-align: center;
+  }
+  
+  .fa-solid{
+    margin-right: 10px;
+  }
+  
+  .footer-content p{
+    max-width: 600px;
+    margin: 10px 10px;
+    line-height: 25px;
+    font-size: 16px;
+    color: black;
+  }
+  
+  .socials{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 5rem 3rem 0;
+  }
+  .socials li{
+    margin: 0 10px;
+  }
+  .socials a{
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+    padding-top: 45px;
+  }
+  .socials a i{
+    font-size: 35px;
+    width: 20px;
+    transition: color .4s ease;
+    letter-spacing: 60px;
+  }
+  .socials a:hover i{
+    color: white;
+  }
+  
+  .footer-bottom{
+    background: #369c2d;
+    width: 100%;
+    padding: 20px;
+    padding-bottom: 10px;
+    text-align: center;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+  
+  .footer-bottom p{
+    float: center;
+    font-size: 16px;
+    word-spacing: 2px;
+    text-transform: capitalize;
+  }
+  
+  
+/*-------Responsive footer-------*/
+@media only screen and (max-width: 768px) {
+footer {
+    padding: 20px;
+    flex-direction: column;
+    text-align: center;
+}
+
+#logoF {
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.footer-content {
+    margin-bottom: 20px;
+}
+
+.footer-content h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+}
+
+.footer-content p {
+    font-size: 14px;
+}
+
+.socials {
+    margin-bottom: 20px;
+}
+
+ul.socials{
+    margin-left: 60px;
+}
+
+.socials li {
+    margin: 0 5px;
+}
+
+.socials a i {
+    font-size: 25px;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+}
+}
+  
+  /* Estilos para dispositivos de pantalla mediana y grande */
+@media only screen and (min-width: 769px) {
+    footer {
+      padding-left: 100px;
+    }
+}
+  
+  
+  

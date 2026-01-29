@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background: #c8e8e9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(rgba(5, 7, 12, 0.573), rgba(5, 7, 12, 0.573)), url(images/filetes.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-size: 100%;
+    background-attachment: fixed;
+}
+
+.container {
+    width: 65%;
+    background: #fff;
+    border-radius: 6px;
+    padding: 20px 60px 30px 40px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.container .content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.container .content .left-side {
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+    position: relative;
+    margin-bottom: 3%;
+}
+
+.content .left-side::before {
+    content: '';
+    position: absolute;
+    width: 100%; /* Cambiar 'height' por 'width' para hacerlo horizontal */
+    height: 2px; /* Cambiar 'width' por 'height' para hacerlo horizontal */
+    bottom: -15px; /* Cambiar 'right' por 'bottom' para hacerlo horizontal */
+    left: 50%;
+    transform: translateX(-50%); /* Cambiar 'translateY' por 'translateX' para hacerlo horizontal */
+    background: #afafb6;
+    text-align: center;
+}  
+
+.content .left-side .details {
+    margin: 14px;
+    text-align: center;
+}
+
+.content .left-side .details i {
+    font-size: 30px;
+    color: #3cb83e;
+    margin-bottom: 10px;
+}
+
+.content .left-side .details .topic {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.content .left-side .details .text-one,
+.content .left-side .details .text-two {
+    font-size: 14px;
+    color: #afafb6;
+}
+
+.container .content .right-side {
+    width: 60%;
+    margin-left: 0;
+    text-align: center;
+}
+
+.content .right-side .topic-text {
+    font-size: 23px;
+    font-weight: 600;
+    color: #3cb83e;
+}
+
+.right-side .input-box {
+    height: 50px;
+    width: 100%;
+    margin: 12px 0;
+}
+
+.right-side .input-box input,
+.right-side .input-box textarea {
+    height: 100%;
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: #F0F1F8;
+    border-radius: 6px;
+    padding: 0 15px;
+    resize: none;
+}
+
+.right-side .message-box {
+    min-height: 110px;
+}
+
+.right-side .input-box textarea {
+    padding-top: 6px;
+}
+
+.right-side .button {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+.right-side .button input[type="button"] {
+    color: #fff;
+    font-size: 18px;
+    outline: none;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    background: #3cb83e;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button input[type="button"]:hover {
+    background: #3cb83e;
+}
+
+@media (max-width: 950px) {
+    .container {
+        margin-top: 15%;
+        width: 90%;
+        padding: 30px 40px 40px 35px;
+    }
+
+    .container .content .right-side {
+        margin-top: 15%;
+        width: 75%;
+        margin-left: 55px;
+    }
+}
+
+@media (max-width: 980px) {
+    .container {
+        margin: 105px 0;
+        height: 100%;
+    }
+
+    .container .content {
+        flex-direction: column-reverse;
+    }
+
+    .container .content .left-side {
+        width: 100%;
+        flex-direction: row;
+        margin-top: 40px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .container .content .left-side::before {
+        display: none;
+    }
+
+    .container .content .right-side {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+
+@media (max-width: 980px) {
+    body {
+        display: flex;
+        justify-content: center;
+        /* align-items: center; */
+        background-size: cover;
+    }
+}
+
+/* -------------------------Barra---------------------- */
+
+a.logo {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 34px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+
+li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif;
+}
+
+a:hover {
+    opacity: 0.8;
+    color: #6A3022;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif;
+    background: #47c73b;
+    height: 12vh;
+    top: 0;
+    left: 0;
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+}
+
+.nav-list li {
+  font-size: 4vh;
+  letter-spacing: 3px;
+  margin-left: 32px;
+  display: flex;
+  justify-content:center ;
+  margin-top: 4px;
+  padding: 10px;
+  font-weight: 400;
+}
+
+.mobile-menu {
+    display: none;
+    cursor: pointer;
+}
+
+.mobile-menu div {
+    width: 32px;
+    height: 2px;
+    background: #fff;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.nav-list.active {
+    transform: translateX(0);
+}
+
+@keyframes navLinkFade {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 980px) {
+    body {
+        overflow-x: hidden;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        margin-bottom: 0;
+    }
+
+    .nav-list {
+        z-index: 10;
+        position: fixed;
+        top: 8vh;
+        bottom: 0;
+        right: 0;
+        width: 50vw;
+        height: 100%;
+        background: #47c73b;
+        flex-direction: column;
+        align-items: center;
+        justify-content: safe;
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in;
+        margin-bottom: 0;
+    }
+
+    .nav-list li {
+        margin-left: 10%;
+        opacity: 0;
+        font-size: 3vh;
+        margin-top: 30%;
+        margin-right: 10px;
+        font-weight: 400;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+}

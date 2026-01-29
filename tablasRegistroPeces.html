@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" title="Registro peces">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Responsive</title>
+    <link rel="stylesheet" href="TABLAS.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+        integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <main class="table">
+        <div class="ventana" id="Vent">
+            <div class="input-box">
+                <span class="details">Registros</span>
+                <select class="form-select" aria-label="Default select example" id="usuarios">
+                    <option value="null">Elija el registro a eliminar...</option>
+                </select>
+            </div>
+
+            <button id="Registrar" class="button" onclick="eliminar()">Eliminar</button>
+        </div>
+
+        <div class="ventana2" id="Vent2"> 
+            <div class="user-details">
+                <div class="input-box" id="user">
+                    <span class="details">Número de pila</span>
+                    <input id="numPila" type="number" placeholder="Digite el número de pila" min="0" required>
+                </div>
+                <button id="RegistrarP" class="button" onclick="agregarPilaNueva()">Guardar</button>
+            </div>
+        </div>
+
+        <section class="table__header">
+            <h1>Peces Registrados</h1>
+            <div class="export__file">
+                <div class="export__file-options">
+                    <img id="export" src="images/export.png" alt="" onclick="salir()">
+                </div>
+            </div>
+        </section>
+
+        <section id="btn">
+            <div>
+                <button id="gris" OnClick="User('#Vent2','#Vent')"><i class="fa fa-plus-circle"></i></button>
+                <button id="azul"><i class="fa-solid fa-user-plus"></i></button>
+                <button id="verde"><i class="fa-solid fa-pencil"></i></button>
+                <button id="rojo" OnClick="User('#Vent','#Vent2')"><i
+                        class="fa-solid fa-trash-can"></i></button>
+                <button id="excel" onclick="exportarTabla()"><i class="fa-solid fa-file-excel fa-lg"></i></button>
+            </div>
+        </section>
+
+        <section class="table__body">
+            <table id="miTabla">
+                <thead>
+                    <tr>
+                        <th> # </th>
+                        <th> Fecha Ingreso </th>
+                        <th> Encargado </th>
+                        <th> Especie</th>
+                        <th> Cantidad</th>
+                        <th> Pila Ingreso</th>
+                        <th>Lote</th>
+                        <th> Pila Proveedor</th>
+                        <th>Lote Proveedor</th>
+                        <th> Proveedor</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla">
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+<script src="./scripTablaRePeces.js"></script>
+<script src="https://unpkg.com/xlsx/dist/xlsx.full.min.js"></script>
+
+</html>

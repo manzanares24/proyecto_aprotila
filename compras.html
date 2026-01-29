@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./compras.css">
+    <title>Compras</title>
+</head>
+<body>
+  
+    
+    <div class="container">
+      <a href="tablacompras.html">
+        <img src="images/export.png" alt="Volver a la tabla" id="export">
+      </a>
+        <div class="title">Registro de Compras</div>
+        <div class="content">
+          <form id="form">
+            <div class="user-details">
+              <div class="input-box" id="Elim">
+                <span class="details">Registro</span>
+                <select class="form-select" aria-label="Default select example" id="compras">
+                  <option value="null">Elija un registro...</option>
+                </select>
+              </div>
+
+              <div class="input-box">
+                <span class="details">Fecha</span>
+                <input id="Fecha" type="datetime" placeholder="Fecha" required>
+              </div>
+
+              <div class="input-box">
+                <span class="details">Fecha Vencimiento</span>
+                <input id="FechaV" type="date" placeholder="Fecha" required>
+              </div>
+
+              <div class="input-box">
+                  <span class="details">Encargado</span>
+                  <input id="Encargado" type="text" placeholder="Encargado" readonly>
+                </div>
+              
+                <div class="input-box">
+                    <span class="details">Tipo de Compra</span>
+                    <select class="form-select" name="Tipo" id="Tipo" required>
+                        <option value="null">Elija el tipo de compra</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                  <span class="details">Proveedor</span>
+                  <select class="form-select" aria-label="Default select example" id="Proveedor" required>
+                    <option value="null">Proveedor</option>
+                  </select>
+                </div>
+  
+
+                <div class="input-box">
+                  <span class="details">Marca</span>
+                  <input id="Marca" type="text" placeholder="Marca producto" pattern="^(?!\s*$).+" required>
+                </div>
+
+                
+
+                <div class="input-box">
+                    <span class="details" id="cantidadCompra">Cantidad <span id="medida"></span></span>
+                    <input id="Cantidad" type="number" placeholder="Cantidadproductocomprado" min="0" required>
+                  </div>
+
+              <div class="input-box">
+                <span class="details">Precio de la compra</span>
+                <input id="PrecioCompra" type="number" placeholder="Precio" min="0" required>
+              </div>
+
+              
+              <div class="input-box">
+                  <span class="details">Observaciones</span>
+                  <input id="Observaciones" type="text" placeholder="Observaciones" pattern="^(?!\s*$).+" required>
+                </div>
+              
+            </div>
+      
+            <button id="Registrar" class="button" onclick="registrar()" type="submit">Registrar</button>
+            <button id="Actualizar" class="button" onclick="actualizar()">Actualizar</button>
+          </form>
+        </div>
+    </div>
+  
+    <script src="compras.js"></script>
+  </body>
+  </html>

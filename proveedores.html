@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./proveedores.css">
+    <title>Proveedores</title>
+</head>
+<body>
+
+  <div class="container">
+    <a href="tablaproveedores.html">
+      <img src="images/export.png" alt="Volver a la tabla" id="export">
+    </a>
+      <div class="title">Proveedores</div>
+      <div class="content">
+        <form id="form">
+          <div class="user-details">
+            <div class="input-box" id="Elim">
+              <span class="details">Registro </span>
+              <select class="form-select" aria-label="Default select example" id="Proveedor">
+                <option value="null">Elija el registro actualizar...</option>
+              </select>
+            </div>
+
+            <div class="input-box">
+              <span class="details">Tipo proveedor</span>
+              <input id="TProveedor" type="text" placeholder="Tipo proveedor" required>
+            </div>
+            <div class="input-box">
+              <span class="details"> Nombre proveedor</span>
+              <input id="NProveedor" type="text" placeholder="Nombre" required>
+            </div>
+            <div class="input-box">
+              <span class="details">Dirección</span>
+              <input id="Dirección" type="text" placeholder="Dirección" required>
+            </div>
+            <div class="input-box">
+              <span class="details">Provincia</span>
+              <select  id="Provincia" required>
+                <option>Seleccione una Provincia...</option>
+                <option value="San José">San José</option>
+                <option value="Alajuela">Alajuela</option>
+                <option value="Cartago">Cartago</option>
+                <option value="Heredia">Heredia</option>
+                <option value="Guanacaste">Guanacaste</option>
+                <option value="Puntarenas">Puntarenas</option>
+                <option value="Limón">Limón</option>
+            </select>
+            </div>
+            <div class="input-box">
+              <span class="details">Cantón</span>
+              <select  id="Cantón" required>
+                <option>Seleccione un Cantón...</option>
+              </select>
+            </div>
+            <div class="input-box">
+              <span class="details">Distrito</span>
+              <select  id="Distrito" required>
+                <option >Seleccione un Distrito...</option>
+              </select>
+            </div>
+            <div class="input-box">
+              <span class="details">Nombre contacto</span>
+              <input id="NContacto" type="text" placeholder="Nombre contacto" required>
+            </div>
+            <div class="input-box">
+              <span class="details">Tipo cédula</span>
+              <select class="form-select" aria-label="Default select example" id="Tcedula" required>
+                <option value="null">Seleccione el tipo de cédula </option>
+                <option value="Física">Física</option>
+                <option value="Jurídica">Jurídica</option>
+            </select>
+            </div>
+            <div class="input-box">
+              <span class="details"> Cédula</span>
+              <input id="Cedula" type="number" placeholder="Digite la cédula" minlength="9" maxlength="9" required>
+            </div>
+            <div class="input-box">
+              <span class="details"> Télefono </span>
+              <input id="Telefono" type="number" placeholder="Digite el télefono" minlength="8" maxlength="8" required>
+            </div>
+
+            <div class="input-box" id="btnEmail">
+              <span class="details"> Email</span>
+              <input id="Email" type="email" placeholder="Digite el correo eléctronico" required>
+            </div>
+
+          <button id="Registrar" class="button" onclick="agregar()" >Registrar</button>
+          <button id="Actualizar" class="button" onclick="actualizar()">Actualizar</button>
+
+        </form>
+      </div>
+  </div>
+
+  <script src="funcionProvincias.js"></script>
+  <script src="proveedores.js"></script>
+
+
+  
+</body>
+</html>

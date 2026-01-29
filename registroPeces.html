@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./registroPeces.css">
+    <title>Registro Peces</title>
+</head>
+<body>
+
+  <div class="container">  
+    <a href="tablasRegistroPeces.html">
+      <img src="images/export.png" alt="Volver a la tabla" id="export">
+    </a>
+      <div class="title">Registrar peces</div>
+      <div class="content">
+        <form id="form">
+          <div class="user-details">
+            <div class="input-box" id="Elim">
+              <span class="details">Registro </span>
+              <select class="form-select" aria-label="Default select example" id="peces">
+                <option value="null">Elija un registro...</option>
+              </select>
+            </div>
+            <div class="input-box">
+              <span class="details">Fecha</span>
+              <input id="Fecha" type="datetime" placeholder="Fecha" required>
+            </div>
+            <div class="input-box">
+              <span class="details">Proveedor</span>
+              <select class="form-select" aria-label="Default select example" id="NombreProveedor" required>
+                <option value="null" >Elija el nombre del proveedor...</option>
+              </select>
+            </div>
+            <div class="input-box">
+              <span class="details">Lote proveedor</span>
+              <input id="LoteProveedor" type="text" placeholder="Lote proveedor" required>
+            </div>
+            <div class="input-box">
+              <span class="details">Lote</span>
+              <input id="Lote" type="text" placeholder="Lote" required>
+            </div>
+            <div class="input-box">
+              <span class="details">Pila proveedor</span>
+              <input id="PilaProveedor" type="text" placeholder="Pila proveedor" required>
+            </div>
+            <div class="input-box">
+              <span class="details">Pila ingreso</span>
+              <select class="form-select" aria-label="Default select example" id="PilaIngreso" required>
+                <option value="null">Elija el numero de pila...</option>
+              </select>
+            </div>
+            <div class="input-box">
+              <span class="details">Encargado</span>
+              <input id="Encargado" type="text" placeholder="Encargado" readonly>
+            </div>
+            <div class="input-box">
+              <span class="details">Especie de pescado</span>
+              <input id="Especie" type="text" placeholder="Especie de pescado" required>
+            </div>
+            <div class="input-box">
+              <span class="details">Cantidad</span>
+              <input id="Cantidad" type="number" placeholder="Cantidad" min="0" required>
+            </div>
+          </div>
+
+          <button id="Registrar" class="button">Registrar</button>
+          <button id="Actualizar" class="button" onclick="actualizar()">Actualizar</button>
+        </form>
+      </div>
+  </div>
+
+  <script src="Conexiones/registroPeces.js"></script>
+</body>
+</html>

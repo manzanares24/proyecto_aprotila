@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" title="Coding design">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Responsive</title>
+    <link rel="stylesheet" href="TABLAS.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+        integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <main class="table">
+        <div class="ventana" id="Vent">
+            <div class="input-box">
+                <span class="details">Producto</span>
+                <select class="form-select" aria-label="Default select example" id="usuarios">
+                    <option value="null">Elija el producto a eliminar...</option>
+                </select>
+            </div>
+
+            <button id="Registrar" class="button" onclick="eliminarUser()">Eliminar</button>
+        </div>
+        <div class="ventana2" id="Vent2">
+            <div class="user-details">
+                <div class="input-box">
+                    <span class="details"> Producto </span>
+                    <select class="form-select" aria-label="Default select example" id="usuarios1">
+                        <option value="null">Elija el producto a actualizar...</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <span class="details">Nombre del producto</span>
+                    <input id="nomProducto" type="text" placeholder="Nombre del producto" pattern="^(?!\s*$).+"
+                        required>
+                </div>
+                <div class="input-box">
+                    <span class="details">Unidad de medida</span>
+                    <select class="form-select" aria-label="Default select example" id="unidadMedida" required>
+                      <option value="null" >Seleccione la unidad de medida...</option>
+                      <option value="KG" >KG</option>
+                      <option value="UND" >UND</option>
+                      <option value="L" >L</option>
+                      <option value="M" >M</option>
+                    </select>
+                  </div>
+                <button id="Registrar" class="button" onclick="actualiza()">Actualizar</button>
+            </div>
+        </div>
+
+        <div class="ventana2" id="Vent3">
+            <div class="user-details">
+                <div class="input-box">
+                    <span class="details">Nombre del producto</span>
+                    <input id="nomProducto1" type="text" placeholder="Nombre del producto" pattern="^(?!\s*$).+"
+                        required>
+                </div>
+
+                <div class="input-box">
+                    <span class="details">Unidad de medida</span>
+                    <select class="form-select" aria-label="Default select example" id="unidadMedida1" required>
+                      <option value="null" >Seleccione la unidad de medida...</option>
+                      <option value="KG" >KG</option>
+                      <option value="UND" >UND</option>
+                      <option value="L" >L</option>
+                      <option value="M" >M</option>
+                    </select>
+                  </div>
+
+                    <button id="RegistrarR" class="button" onclick="registrar()">Guardar</button>
+                </div>
+            </div>
+            <section class="table__header">
+                <h1>Compra de productos</h1>
+                <div class="export__file">
+                    <div class="export__file-options">
+                        <img id="export" src="images/export.png" alt="" onclick="salir()">
+                    </div>
+                </div>
+            </section>
+
+            <section id="btn">
+                <div>
+                    <button id="azul" OnClick="User('#Vent3','#Vent2','#Vent')"><i
+                            class="fa-solid fa-user-plus"></i></button>
+                    <button id="verde" OnClick="User('#Vent2','#Vent','#Vent3')"><i
+                            class="fa-solid fa-pencil"></i></button>
+                    <button id="rojo" OnClick="User('#Vent','#Vent2','#Vent3')"><i
+                            class="fa-solid fa-trash-can"></i></button>
+                </div>
+            </section>
+
+            <section class="table__body">
+                <table>
+                    <thead>
+                        <tr>
+                            <th> # </th>
+                            <th> Nombre del producto </th>
+                            <th> Unidad de medida </th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla">
+                    </tbody>
+                </table>
+            </section>
+    </main>
+</body>
+<script src="validaciones/tablaCompraProductos.js"></script>
+
+</html>

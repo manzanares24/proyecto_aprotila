@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./pilas..css">
+    <title>Mantenimiento Pilas</title>
+</head>
+<body>
+  
+    
+    <div class="container">
+      <a href="tablapilas.html">
+        <img src="images/export.png" alt="Volver a la tabla" id="export">
+      </a>
+        <div class="title">Mantenimiento de Pilas</div>
+        <div class="content">
+          <form id="form">
+            <div class="user-details">
+              <div class="input-box" id="Elim">
+                <span class="details">Registro</span>
+                <select class="form-select" aria-label="Default select example" id="ventas">
+                  <option value="null">Elija el registro a eliminar...</option>
+                </select>
+              </div>
+
+              <div class="input-box">
+                <span class="details">Fecha</span>
+                <input id="Fecha" type="datetime" placeholder="Fecha" required>
+              </div>
+
+              <div class="input-box">
+                  <span class="details">Encargado</span>
+                  <input id="Encargado" type="text" placeholder="Encargado" readonly>
+                </div>
+              
+                <div class="input-box">
+                  <span class="details">Pila</span>
+                  <select class="form-select" aria-label="Default select example" id="PilaIngreso" required>
+                    <option value="null">Elija el numero de pila...</option>
+                  </select>
+                </div>
+
+                <div class="input-box">
+                    <span class="details">Disponibilidad</span>
+                    <input id="Disponibilidad" type="text" placeholder="Disponibilidad" pattern="^(?!\s*$).+" required>
+                  </div>
+
+              <div class="input-box">
+                  <span class="details">Descripción</span>
+                  <input id="Descripcion" type="text" placeholder="Descripcion" pattern="^(?!\s*$).+" required>
+                </div>
+              
+            </div>
+      
+            <button id="Registrar" class="button">Registrar</button>
+            <button id="Actualizar" class="button" onclick="actualizar()">Actualizar</button>
+          </form>
+        </div>
+    </div>
+  
+    <script src="pilas.js"></script>
+  </body>
+  </html>

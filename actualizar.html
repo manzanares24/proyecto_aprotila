@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>actualizar </title>
+  <link rel="stylesheet" href="alimentacion.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <div class="container">
+    <div class="title">Alimentación</div>
+    <div class="content">
+      <form action="#">
+        <div class="user-details">
+          <div class="input-box">
+            <span class="details">Fecha</span>
+            <input id="Fecha" type="datetime" placeholder="Fecha" required>
+          </div>
+          <div class="input-box">
+            <span class="details">Pila </span>
+            <select class="form-select" aria-label="Default select example" id="NumPila">
+              <option value="null">Elija el número de pila...</option>
+            </select>
+          </div>
+          <div class="input-box">
+            <span class="details">Cantidad</span>
+            <input id="Cantidad" type="text" placeholder="Cantidad concentrado" required>
+          </div>
+          <div class="input-box">
+            <span class="details">Tipo concentrado</span>
+            <input id="TConcentrado" type="text" placeholder="Tipo concentrado" required>
+          </div>
+          <div class="input-box">
+            <span class="details">Encargado</span>
+            <input id="Encargado" type="text" placeholder="Encargado" readonly>
+          </div>
+          <div class="input-box">
+            <span class="details">Observaciones</span>
+            <input id="Observaciones" type="text" placeholder="Observaciones" required>
+          </div>
+        </div>
+
+        <button id="Guardar" class="button" onclick="agregar()">Guardar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="validaciones/alimentacion.js"></script>
+  <script src="barra.js"></script>
+  <script src="alimentacion.js"></script>
+  <script src="scripTablaAlim.js"></script>
+</body>
+
+</html>

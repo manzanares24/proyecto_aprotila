@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="trazabilidad.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Trazabilidad</title>
+
+<body>
+
+  <div class="container">
+    <a href="./tablaTrazabilidad.html">
+      <img src="images/export.png" alt="Volver a la tabla" id="export">
+    </a>
+    <div class="title">Registro Trazabilidad</div>
+    <div class="content">
+      <form id="form">
+        <div class="user-details">
+          <div class="input-box" id="Elim">
+            <span class="details">Registro</span>
+            <select class="form-select" aria-label="Default select example" id="trazab">
+              <option value="null">Elija un registro...</option>
+            </select>
+          </div>
+          <div class="input-box">
+            <span class="details">Fecha</span>
+            <input id="Fecha" type="datetime" placeholder="Fecha" required>
+          </div>
+          <div class="input-box">
+            <span class="details">Encargado</span>
+            <input id="Encargado" type="text" placeholder="Encargado" readonly>
+          </div>
+
+          <div class="input-box">
+            <span class="details">Pila Actual</span>
+            <select class="form-select" aria-label="Default select example" id="PilaActual" required>
+              <option value="null">Seleccione el número de pila</option>
+            </select>
+            <span id="CantDisponible" class="details">Cantidad Disponible: <span id="CantDisponible2">0</span> Lote: <span id="CantLote">0</span></span>
+          </div>
+
+          <div class="input-box">
+            <span class="details"> Pila Destino </span>
+            <select class="form-select" aria-label="Default select example" id="PilaDestino" required>
+              <option value="null">Elija la pila de destino</option>
+            </select>
+          </div>
+
+          <div class="input-box">
+            <span class="details">Tipo Pez</span>
+            <input id="tipoPez" type="text" placeholder="tipoPez" required>
+          </div>
+
+          <div class="input-box">
+            <span class="details">Cantidad</span>
+            <input id="Cantidad" type="number" placeholder="Cantidad" required>
+          </div>
+
+          <button id="Registrar" class="button" onclick="trazabilidad()">Registrar</button>
+          <button id="Actualizar" class="button" onclick="actualizar()">Actualizar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="trazabilidad.js"></script>
+</body>
+
+</html>

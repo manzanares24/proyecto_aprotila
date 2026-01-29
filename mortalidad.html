@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mortalidad.css">
+    <title>Mortalidad</title>
+</head>
+<body>
+    <div class="container">
+        <a href="tablamortalidad.html">
+            <img src="images/export.png" alt="Volver a la tabla" id="export">
+          </a>
+        <div class="title">Mortalidad</div>
+        <div class="content">
+            <form action="#">
+                <div class="user-details">
+                    <div class="input-box" id="Elim">
+                    <span class="details">Registro </span>
+                    <select class="form-select" aria-label="Default select example" id="alimento">
+                        <option value="null">Elija el registro a actualizar...</option>
+                    </select>
+                    </div>
+
+                    <div class="input-box">
+                    <span class="details">Fecha</span>
+                    <input id="Fecha" type="datetime" placeholder="Fecha" required>
+                    </div>
+                    <div class="input-box">
+                    <span class="details">Pila </span>
+                    <select class="form-select" aria-label="Default select example" id="NumPila">
+                        <option value="null">Elija el número de pila...</option>
+                    </select>
+                    <span id="CantDisponible" class="details">Cantidad Disponible: <span id="CantDisponible2">0</span> Lote: <span id="CantLote">0</span></span>
+                    </div>
+                    <div class="input-box">
+                    <span class="details">Cantidad</span>
+                    <input id="Cantidad" type="text" placeholder="Cantidad peces muertos" required>
+                    </div>
+                    
+                    <div class="input-box">
+                    <span class="details">Encargado</span>
+                    <input id="Encargado" type="text" placeholder="Encargado" readonly>
+                    </div>
+                    <div class="input-box">
+
+                    <span class="details">Observaciones</span>
+                    <input id="Observaciones" type="text" placeholder="Observaciones" required>
+                    </div>
+                </div>
+
+                <button id="Guardar" class="button" onclick="agregar()">Guardar</button>
+                <button id="Actualizar" class="button" onclick="actualizar()">Actualizar</button>
+
+            </form>
+        </div>
+    </div>
+    <script src="mortalidad.js"></script>
+    <script src="validaciones/mortalidad.js"></script>
+</body>
+</html>
